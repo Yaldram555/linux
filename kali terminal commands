@@ -1,0 +1,129 @@
+LINUX COMMAND NOTES – LIST FORMAT
+(from NetworkChuck + David Bombal videos)
+
+==============================
+📁 BASIC NAVIGATION COMMANDS
+==============================
+1. ls                   → List files
+2. ls -l                → Long listing format
+3. ls -a                → Show hidden files
+4. pwd                  → Print current directory
+5. cd ~                 → Go to home directory
+6. cd ..                → Go up one directory
+7. cd foldername        → Go into folder
+
+=============================
+📝 FILE CREATION & VIEWING
+=============================
+8. touch filename       → Create empty file
+9. echo "text" > file   → Write text into file
+10. nano filename       → Open file in nano editor
+11. cat filename        → Show file content
+12. less filename       → View long file (scrollable)
+13. head filename       → Show first 10 lines
+14. tail filename       → Show last 10 lines
+
+==================================
+📂 FILE & DIRECTORY OPERATIONS
+==================================
+15. mkdir foldername    → Create new directory
+16. cp src dst          → Copy file or folder
+17. mv src dst          → Move or rename
+18. rm filename         → Delete file
+19. rm -r folder        → Delete folder recursively
+20. rmdir folder        → Delete empty folder
+21. ln -s target link   → Create symbolic link
+
+===============================
+👤 USER & SESSION MANAGEMENT
+===============================
+22. whoami              → Show current username
+23. adduser username    → Add new user
+24. passwd username     → Change password
+25. su username         → Switch user
+26. exit                → Logout current user
+27. clear               → Clear the terminal
+
+==================================
+📦 PACKAGE MANAGEMENT & HELP
+==================================
+28. sudo apt update                     → Refresh package list
+29. sudo apt install packagename       → Install package
+30. man command                         → Manual page
+31. whatis command                      → Brief command info
+32. which command                       → Show executable path
+33. finger username                     → Show user info (needs install)
+
+============================
+🌐 NETWORKING COMMANDS
+============================
+34. ssh user@host              → Remote login
+35. ping domain.com            → Test connectivity
+36. traceroute domain.com      → Trace route
+37. wget URL                   → Download file
+38. curl URL > filename        → Save downloaded content
+39. netstat                    → Show network connections
+40. ss                         → Show open sockets
+41. ip address / ifconfig      → Show IP & interface info
+42. resolvectl status          → DNS resolver status
+
+=============================
+🛡️ FIREWALL & PERMISSIONS
+=============================
+43. chmod +x file.sh           → Make script executable
+44. chown user:group file      → Change owner
+45. iptables                   → Low-level firewall tool
+46. ufw enable/disable/status  → Easy firewall interface
+
+==============================
+📊 SYSTEM MONITORING
+==============================
+47. uname -a                  → System info
+48. neofetch                  → Fancy system summary
+49. cal                       → Display calendar
+50. free -h                   → Show memory usage
+51. df -h                     → Show disk space
+52. ps aux                    → Show all running processes
+53. top                       → Real-time process monitor
+54. htop                      → Enhanced process viewer
+55. kill PID                  → Kill process by PID
+56. pkill -f name             → Kill process by name
+57. history                   → Show terminal history
+58. reboot                    → Restart system
+59. shutdown -h now           → Shutdown immediately
+
+============================
+🎯 ADVANCED HACKING TOOLS
+============================
+60. grep pattern file         → Search text pattern
+61. awk '{print $1}' file     → Advanced text processing
+62. tmux                      → Terminal multiplexer
+63. at time command           → Schedule command once
+64. crontab -e                → Edit recurring tasks
+65. nmap IP/host              → Network scanning
+66. masscan                   → Fast port scanner
+67. whois domain.com          → Domain info
+68. whatweb domain.com        → Web server tech info
+69. tcpdump                   → Network packet sniffer
+70. tshark                    → Wireshark CLI version
+71. gobuster dir              → Directory brute-forcer
+72. nikto -h host             → Web server scanner
+73. sublist3r domain          → Subdomain enumeration
+74. wpscan                    → WordPress vulnerability scan
+75. amass enum -d domain.com  → Subdomain reconnaissance
+76. searchsploit keyword      → Local exploit search
+77. nc -lvnp port             → Netcat listener
+78. chmod +s /bin/bash        → Set SUID (for privilege escalation)
+79. pkexec /bin/bash          → Privilege escalation trick (if allowed)
+
+============================
+💡 TIPS & SHORTCUTS
+============================
+80. Ctrl+C                    → Stop current command
+81. Ctrl+L                    → Clear screen
+82. Tab                       → Autocomplete command
+83. Ctrl+Z                    → Pause job
+84. bg                        → Resume paused job in background
+85. fg                        → Resume paused job in foreground
+86. & at end of command       → Run command in background
+
